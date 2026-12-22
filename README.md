@@ -1,65 +1,39 @@
-<!--
-  Profile README for github.com/begoneBOT
-
-  LINK SLOTS
-  Badges marked "coming soon" are unlinked on purpose. Each one has a
-  LINK-SLOT comment next to it. To activate a slot, wrap the <img> in
-  <a href="YOUR-URL">…</a> and change "coming soon" in the badge URL to
-  something like "profile". All slots are in the badge row at the top.
--->
-
 <div align="center">
 
 # Hi, I'm shia 👋
 
 <img src="https://avatars.githubusercontent.com/u/107975312?v=4&s=320" alt="Munch's avatar" width="150" />
 
-### AI · Quant · Machine Learning 
+### Computer Science · Quantitative Finance · Machine Learning
 
-<p>
-Drawn to the place where markets meet models: quantitative finance, machine learning and AI.
-I'm exploring how data, statistics and code can find signal in noise, and I'll share experiments here as they take shape.
-</p>
+[ROYAHA](https://royaha.co/) · [MunchKit](https://royaha.co/kit/) · [MunchShift](https://royaha.co/shift/)
 
 <p>
 <a href="https://github.com/begoneBOT?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub repositories" /></a>
 <a href="https://www.linkedin.com/in/arshian/"><img src="https://img.shields.io/badge/LinkedIn-arshian-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjIyIiBoZWlnaHQ9IjIyIiByeD0iMy41IiBmaWxsPSIjRkZGRkZGIi8%2BPHJlY3QgeD0iNSIgeT0iOS41IiB3aWR0aD0iMyIgaGVpZ2h0PSI5IiBmaWxsPSIjMEE2NkMyIi8%2BPGNpcmNsZSBjeD0iNi41IiBjeT0iNi4zIiByPSIxLjgiIGZpbGw9IiMwQTY2QzIiLz48cGF0aCBkPSJNMTAuNSA5LjVoMi45djEuM2MuNS0uOSAxLjYtMS42IDMuMS0xLjYgMi42IDAgMy41IDEuNiAzLjUgNC4xdjUuMmgtM3YtNC42YzAtMS4yLS4zLTItMS40LTItMS4yIDAtMS42LjktMS42IDIuMXY0LjVoLTMuNXoiIGZpbGw9IiMwQTY2QzIiLz48L3N2Zz4K" alt="LinkedIn" /></a>
-<!-- LINK-SLOT:orcid --><a href="https://orcid.org/0009-0007-1360-4961"><img src="https://img.shields.io/badge/ORCID-0009--0007--1360--4961-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID 0009-0007-1360-4961" /></a>
-<!-- LINK-SLOT:huggingface --><a href="https://huggingface.co/begonebot"><img src="https://img.shields.io/badge/Hugging%20Face-begonebot-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face profile" /></a>
-<!-- LINK-SLOT:arxiv --><img src="https://img.shields.io/badge/arXiv-coming%20soon-B31B1B?style=for-the-badge&logo=arxiv&logoColor=white" alt="arXiv (link coming soon)" />
-<!-- LINK-SLOT:pypi --><img src="https://img.shields.io/badge/PyPI-coming%20soon-3775A9?style=for-the-badge&logo=pypi&logoColor=white" alt="PyPI (link coming soon)" />
-<!-- LINK-SLOT:hf-spaces --><img src="https://img.shields.io/badge/HF%20Spaces-demo%20coming%20soon-FF9D00?style=for-the-badge&logo=huggingface&logoColor=white" alt="Hugging Face Spaces demo (link coming soon)" />
-<!-- LINK-SLOT:devto --><img src="https://img.shields.io/badge/DEV-coming%20soon-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white" alt="DEV Community (link coming soon)" />
-<!-- LINK-SLOT:buymeacoffee --><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-coming%20soon-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy Me a Coffee (link coming soon)" />
+<a href="https://orcid.org/0009-0007-1360-4961"><img src="https://img.shields.io/badge/ORCID-0009--0007--1360--4961-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID 0009-0007-1360-4961" /></a>
+<a href="https://huggingface.co/begonebot"><img src="https://img.shields.io/badge/Hugging%20Face-begonebot-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face profile" /></a>
 </p>
 
 </div>
 
 ---
 
-## 🧑‍💻 About Me
-
-I'm a Computer Science student at the University of Arizona who got into code by building websites and now wants to point it at harder problems. What pulls me in most is the overlap of data, markets and models, and I'm working my way deeper into quantitative finance, machine learning and AI.
-
-- 🎓 **Studying Computer Science** at the University of Arizona, graduating in 2027.
-- 📊 **Working with data in Python:** I've built programs that pull numbers out of CSV files, measure digit frequencies and test whether a dataset follows Benford's Law.
-- 🧠 **Heading into quant, ML and AI:** learning the statistics and tooling behind models that find signal in noisy data.
-- 🌐 **Shipping for real people:** I've designed and built websites for small businesses and for my own portfolios.
-- 📸 **Beyond the screen:** I'm a freelance photographer and drone pilot, and I speak English and Farsi.
-
----
-
 ## 🚀 Featured Projects
 
-Projects coming soon. I'll add them here as I build them.
+[**ROYAHA**](https://royaha.co/) means “dreams” in Farsi. It’s where I share the apps, games and free tools I build while studying computer science at the University of Arizona.
 
----
+| Project | What you can do | Code |
+| --- | --- | --- |
+| [MunchKit](https://royaha.co/kit/) | Use 191 browser tools to [merge PDFs](https://royaha.co/kit/#merge-pdfs), [graph equations](https://royaha.co/kit/#munchcalc) or [study flashcards](https://royaha.co/kit/#munchrecall). Files stay on your device. | [Source](https://github.com/begoneBOT/MunchKit) |
+| [MunchShift](https://royaha.co/shift/) | Spend a day at a fictional ferry company. Try three roles, follow the inbox and edit a team capacity workbook. | [Source](https://github.com/begoneBOT/MunchShift) |
+| [Course portfolio](https://begonebot.github.io/arshia-course-portfolio/) | See my work on a campus blog and a networked Java game, plus a few of my photographs. | [Source](https://github.com/begoneBOT/arshia-course-portfolio) |
 
-## 📝 Research & Writing
+## 🧑‍💻 About Me
 
-Links coming soon. Articles, write-ups and any papers will be listed here as they're published.
+I got into programming by building websites for small businesses. Now I’m interested in how statistics and machine learning can help us understand financial markets. One of my Python projects counts leading digits in CSV data and tests how closely they follow Benford’s law.
 
----
+I’m in the University of Arizona class of 2027. Outside of class, I’m a freelance photographer and drone pilot. I speak English and Farsi.
 
 ## 🤝 Community & Open Source
 
